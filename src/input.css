@@ -4,3 +4,41 @@
     width: 1250px;
     margin: 0 auto;
 }
+
+@layer components{
+    .banner_btn{
+        @apply bg-[#393E46]/75 text-white text-[18px] font-bold font-[Poppins] py-[10px] px-[32px] rounded-[24px] hover:bg-[#00ADB5];
+    }
+
+    .heading_tag{
+        @apply text-white text-[96px] font-bold font-[Poppins] pt-[195px];
+    }
+
+    .common_heading{
+        @apply text-white text-[64px] font-bold font-[Poppins];
+    }
+
+    .recent_list{
+        @apply bg-[#393E46]/75 text-white text-[18px] font-bold font-[Poppins] py-[10px] px-[32px] rounded-[24px] hover:bg-[#00ADB5];
+    }
+
+    .recent_img{
+        @apply bg-[#393E46]/50 px-[51px] py-[61px] rounded-[16px];
+    }
+
+    .input_heading{
+        @apply text-[18px] text-[#EEEEEE] font-bold font-[poppins] pb-[10px];
+    }
+
+    .got_input{
+        @apply bg-[#393E46]/50 text-[#EEEEEE]/50 text-[18px] font-bold font-[Poppins] py-[16px] pl-[24px] pr-[25px] rounded-[16px];
+    }
+
+    .msg_input{
+        @apply bg-[#393E46]/50 text-[#EEEEEE]/50 text-[18px] font-bold font-[Poppins] pl-[24px] pr-[360px] pt-[16px] pb-[237px] rounded-[16px];
+    }
+
+    .footer_list{
+        @apply flex justify-center gap-[48px] text-[18px] text-[#EEEEEE] font-medium font-[poppins];
+    }
+}
